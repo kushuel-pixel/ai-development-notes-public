@@ -1,6 +1,6 @@
 {
   "schema": "public-file-manifest-v1",
-  "date": "2026-10-24",
+  "date": "2026-12-10",
   "scope": "Public activity introduction only. Mathematical source and evidence are linked, not bundled.",
   "self_excluded": "PUBLIC_FILE_MANIFEST.json",
   "payload_file_count": 11,
@@ -24,18 +24,18 @@
     },
     {
       "path": "PUBLICATION_POLICY.md",
-      "bytes": 1724,
-      "sha256": "0eb149d9df26ceed4cda6649cb960dc8f997d60db061ff04c4a747ab6e490253"
+      "bytes": 2111,
+      "sha256": "ec21e10b4b8def553e0ae65880b1e6dbe315474282978b6b2b7410db34190620"
     },
     {
       "path": "README.md",
-      "bytes": 2718,
-      "sha256": "e6e407c5471b5a58ec85f4d69af1842e5ed3b3578bab83ac85f352a6c820d8db"
+      "bytes": 3285,
+      "sha256": "6842b0b4a2a8dd34545197b0d3bd29eaaa56d3d1c07c22ce3c51556262befaa3"
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 1691,
-      "sha256": "9d1f07590105d4ea82caa3f02973f72af99727d132af20a9d8283073bce6b32f"
+      "bytes": 2266,
+      "sha256": "4f382df2545a352cec1a441f08b9ca2896c52bf41d0304aa75f35c8fd402b8ce"
     },
     {
       "path": "TIMELINE.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "cases/math.md",
-      "bytes": 1945,
-      "sha256": "38251c3824eb899f28d5e0ec3b69556ba53aa3f40b5e2e9ee02ee80d17890a4c"
+      "bytes": 3034,
+      "sha256": "c0d1253c4c356161f424666f2e24e776974d2ed39b3cae271680dd4b9a870ab4"
     },
     {
       "path": "cases/pob.md",
