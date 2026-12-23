@@ -1,10 +1,12 @@
 # kushuel（クシュ）｜AIを使った研究・開発と検証
 
-AIと一緒にソフトウェアを作り、仮説を立て、結果を確かめています。題材が変わっても、私が大切にしているのは「何を確かめれば、この結果を次の作業に使えるか」という問いです。
+私は英語もプログラムコードも、自力では読み書きできません。AIと日本語で対話しながら、ソフトウェアを作り、仮説を試しています。
+
+題材が変わっても、大切にしているのは「何を確かめれば、この結果を次の作業に使えるか」という問いです。
 
 ゲーム用ツールの挙動を調べるときは、入力条件を変えて計算結果を見比べます。数学では、主張が成り立つ条件を明示し、証明をLean 4で検査します。このページでは、それぞれの題材で何を試し、どこまで確認できたかを紹介します。
 
-*I use AI to build software and test ideas. My work ranges from game tools to formal verification. I document what I checked and what remains open.*
+*I rely on AI to read and write both English and code. I work with AI in Japanese to build software and test ideas. My work ranges from game tools to formal verification. I document what I checked and what remains open.*
 
 **[将棋AIをもっと強くしたい。そこから、なぜ指し手が変わったのかを調べるまで](cases/shogi.md)**
 

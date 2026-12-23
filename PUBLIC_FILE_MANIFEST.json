@@ -19,8 +19,8 @@
     },
     {
       "path": "AI_USE.md",
-      "bytes": 987,
-      "sha256": "3d7ae97bd8c970f387709117dbf06e936bee315e9ce0284d7011c937de9cea56"
+      "bytes": 1168,
+      "sha256": "c8693a2a8215fd160da726e13603864a8f14859b3141b04462009e2dded798f2"
     },
     {
       "path": "PUBLICATION_POLICY.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4291,
-      "sha256": "d034ce5e250a9d717425ae5dae4154316f6cd92b8c4df93fae736fc33d4c668b"
+      "bytes": 4449,
+      "sha256": "7cac92165bb32a163fdfb957be7e133bf66a45d5a54b886797ec13798779b804"
     },
     {
       "path": "REPRODUCIBILITY.md",
