@@ -1,6 +1,6 @@
 {
   "schema": "public-file-manifest-v1",
-  "date": "2026-12-10",
+  "date": "2026-12-23",
   "scope": "Public activity introduction only. Mathematical source and evidence are linked, not bundled.",
   "self_excluded": "PUBLIC_FILE_MANIFEST.json",
   "payload_file_count": 11,
@@ -29,18 +29,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 3285,
-      "sha256": "6842b0b4a2a8dd34545197b0d3bd29eaaa56d3d1c07c22ce3c51556262befaa3"
+      "bytes": 3634,
+      "sha256": "a5f3aeb426c3947b7ade5c14728443598bead5db0914d7ada5ee95a903a2e2ac"
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 2266,
-      "sha256": "4f382df2545a352cec1a441f08b9ca2896c52bf41d0304aa75f35c8fd402b8ce"
+      "bytes": 2418,
+      "sha256": "d60e34a730d0a96b549ac4a1f1bdf215ff8d838295c465949139c2f04cd6aa4b"
     },
     {
       "path": "TIMELINE.md",
-      "bytes": 1412,
-      "sha256": "01dccc9284003b32454285d5c62f5101764064ab8dfcbfb9d8d1ac302cbf4b61"
+      "bytes": 1889,
+      "sha256": "61940c97a8c7cc8ccc4170d3b2b923ff0987b26a272aa2772db9708a43ee3067"
     },
     {
       "path": "cases/janken.md",

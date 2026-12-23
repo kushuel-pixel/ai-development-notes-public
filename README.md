@@ -1,54 +1,48 @@
-# kushuel（クシュ）｜AIを使った開発・研究の記録
+# kushuel（クシュ）｜AIを使った研究・開発と検証
 
-2026年5月末から、AIを使った開発・研究に取り組んでいます。主な題材は、Path of Building（PoB）の調査、ゲームの試作、数学のLean 4形式化です。
+AIと一緒にソフトウェアを作り、仮説を立て、結果を確かめています。題材が変わっても、私が大切にしているのは「何を確かめれば、この結果を次の作業に使えるか」という問いです。
 
-私は目的・対象範囲・優先順位・結果の採否を決め、調査・実装・形式化などにAIを活用しています。詳しくは[人間とAIの役割](AI_USE.md)をご覧ください。
+ゲーム用ツールの挙動を調べるときは、入力条件を変えて計算結果を見比べます。数学では、主張が成り立つ条件を明示し、証明をLean 4で検査します。このページでは、それぞれの題材で何を試し、どこまで確認できたかを紹介します。
+
+*I use AI to build software and test ideas. My work ranges from game tools to formal verification. I document what I checked and what remains open.*
+
+## 取り組んでいるテーマ
+
+以下はテーマ名のみの紹介です。実装や測定結果は公開していません。
+
+- AIを使った仮説の検証と反証
+- プログラミング言語とコンパイラ
+- 既存ソフトウェアとAIの連携
+- 将棋AIの比較実験
+- 経済シミュレーション
+
+## 公開している活動記録
+
+| 題材 | 取り組んだこと | 読める資料 |
+|---|---|---|
+| [ジャンケンゲーム](cases/janken.md) | 勝敗を表示する習作から、ライフ制と対戦履歴を備えた「三手決闘」へ | 試作の経緯 |
+| [Path of Building](cases/pob.md) | フラスコの有効・無効など、入力の違いが計算結果にどう影響するかを調査 | 調査の概要 |
+| [VLN](cases/vln.md) | ツールの試作と見直し | 開発を振り返った記録 |
+| [数学と形式検証](cases/math.md) | パズルの最短手数や、指定した操作で目標に到達できる手数を検証 | 証明コード・再現手順への案内 |
+
+## 人とAIの役割
+
+私は目的、調べる範囲、優先順位を決め、結果を採用するか判断します。調査、設計案、実装、証明候補の作成、検証、文書作成にはAIを活用しています。
+
+[人間とAIの役割](AI_USE.md) · [活動年表](TIMELINE.md) · [公開資料と確認範囲](REPRODUCIBILITY.md)
+
+## 手元で検証を試す
+
+- [4×4ライツアウト](https://github.com/kushuel-pixel/lean-lights-out-4x4) — 代表盤面4種類で、解ける配置のうち最も手数がかかるものを調べます。Leanによる証明と、別の方法で検算する手順があります。
+- [ダンス帽 × 閉区間](https://github.com/kushuel-pixel/lean-dunce-hat-collapse) — 既知の具体例で、131手の縮約手順と連続収縮を確認します。
+- [指定した入力族の n+8 手上界](https://github.com/kushuel-pixel/acc-nplus8-lean) — 固定した操作モデルでの到達手順を示した部分成果です。最短性は主張していません。[ACC-P000019 の対象範囲と未確認事項](cases/math.md) · [投稿時の固定版](https://github.com/kushuel-pixel/acc-nplus8-lean/tree/3ce25bf13b32d31e6989ab663a913b65779624e4)
+
+ACC-P000019 の「部分成果」は投稿者による申告です。プラットフォームによる検証を意味せず、第三者による独立再現と専門家の査読は未確認です。
 
 ## ご質問・改善案
 
-公開した成果についての疑問点や改善案があれば、[GitHub Issues](https://github.com/kushuel-pixel/ai-development-notes-public/issues) にお寄せください。投稿は公開されますので、個人情報や非公開資料は載せないでください。
+公開資料へのご質問や改善案は [GitHub Issues](https://github.com/kushuel-pixel/ai-development-notes-public/issues) にお寄せください。投稿は公開されますので、個人情報や非公開資料は載せないでください。
 
-## 公開した成果
-
-**指定したランク2の入力族に対する、n+8手の上界構成のLean 4形式化**
-
-固定した操作モデルのもとで、すべての自然数n（0を含む）について、指定した入力族から目標の順序付きの組(x, y)へn+8手で到達する構成をまとめました。最短性は主張していません。
-
-- [公開リポジトリ：acc-nplus8-lean](https://github.com/kushuel-pixel/acc-nplus8-lean)
-- [投稿で参照する固定commit](https://github.com/kushuel-pixel/acc-nplus8-lean/tree/3ce25bf13b32d31e6989ab663a913b65779624e4)
-- SAIR ACC Proof Track：**ACC-P000019**、**Partial result（部分成果）**
-- 投稿タイトル：*A Lean 4 Formalization of an n+8-Move Upper Bound for a Rank-Two Family*
-
-SAIR上での公開投稿を確認しています。投稿に表示される区分と完全性は著者の申告であり、プラットフォームによる検証済みという意味ではありません。第三者による独立再現と、人間専門家の査読は未確認です。
-
-詳しい対象範囲は[数学の活動紹介](cases/math.md)に記載しています。
-
-## 小さなLean検証例
-
-具体例を題材に、Leanによる検証の使い方を紹介しています。
-
-- [ダンス帽 × 閉区間](https://github.com/kushuel-pixel/lean-dunce-hat-collapse)：既知の具体例について、131手の縮約手順と連続収縮を確認しています。
-- [4×4ライツアウト](https://github.com/kushuel-pixel/lean-lights-out-4x4)：4種類の代表盤面で、解ける配置の最短手数の最大値を確認しています。
-
-日本語の説明、証明コード、再現手順は各リポジトリにあります。
-
-## 主な活動
-
-| 活動 | 内容 |
-|---|---|
-| [Path of Building（PoB）の調査](cases/pob.md) | ゲーム『Path of Exile』向けの構成・性能検討ツールについて、計算や入力状態を調べた活動 |
-| [ジャンケンゲーム](cases/janken.md) | 最初の習作と、ライフ制・対戦履歴を加えた「三手決闘」の試作 |
-| [VLNの試作](cases/vln.md) | 本人にとって転機となったツール制作の経験 |
-| [数学のLean 4形式化](cases/math.md) | 指定した入力族のn+8手上界と、小さなLean検証例 |
-
-活動の時期は[活動年表](TIMELINE.md)にまとめています。
-
-## 資料について
-
-数学の証明コードと検証資料は、上記の公開リポジトリで配布しています。この一式には、活動紹介と参照先を収録しています。
-
-資料の有無と確認範囲は[公開資料と確認範囲](REPRODUCIBILITY.md)、利用許諾は[公開範囲とライセンス](PUBLICATION_POLICY.md)をご覧ください。
-
-更新：2026-12-10（日本時間）
+[公開範囲とライセンス](PUBLICATION_POLICY.md) · 2026年12月23日更新（日本時間）
 
 Copyright 2026 kushuel
