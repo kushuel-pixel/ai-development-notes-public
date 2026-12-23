@@ -3,8 +3,8 @@
   "date": "2026-12-23",
   "scope": "Public activity introduction only. Mathematical source and evidence are linked, not bundled.",
   "self_excluded": "PUBLIC_FILE_MANIFEST.json",
-  "payload_file_count": 11,
-  "total_file_count_including_this_manifest": 12,
+  "payload_file_count": 12,
+  "total_file_count_including_this_manifest": 13,
   "license_scope": "See PUBLICATION_POLICY.md. No blanket additional license is granted for this activity introduction.",
   "files": [
     {
@@ -19,8 +19,8 @@
     },
     {
       "path": "AI_USE.md",
-      "bytes": 660,
-      "sha256": "ef8746edce2bdc374b220ba62cd8168f447a1fe0dffe9e2e6a4f7c89529a9ac4"
+      "bytes": 987,
+      "sha256": "3d7ae97bd8c970f387709117dbf06e936bee315e9ce0284d7011c937de9cea56"
     },
     {
       "path": "PUBLICATION_POLICY.md",
@@ -29,18 +29,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 3634,
-      "sha256": "a5f3aeb426c3947b7ade5c14728443598bead5db0914d7ada5ee95a903a2e2ac"
+      "bytes": 4121,
+      "sha256": "5eb677d303a774903b8a3b2a32a99039bd8fa1baef90e8d7729e9c60833d1d0f"
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 2418,
-      "sha256": "d60e34a730d0a96b549ac4a1f1bdf215ff8d838295c465949139c2f04cd6aa4b"
+      "bytes": 2708,
+      "sha256": "3369d42df995a9cbc7c4b3360555fe800a4c7b879fa6eecb96d32633d4967898"
     },
     {
       "path": "TIMELINE.md",
-      "bytes": 1889,
-      "sha256": "61940c97a8c7cc8ccc4170d3b2b923ff0987b26a272aa2772db9708a43ee3067"
+      "bytes": 2044,
+      "sha256": "12758207e6556e89ef6747670bc361116ca6dad6352dc32eeea5e1538d5d6148"
     },
     {
       "path": "cases/janken.md",
@@ -56,6 +56,11 @@
       "path": "cases/pob.md",
       "bytes": 1300,
       "sha256": "349a05ba0431691eeccca5984689ba71eccc21722a3669ceb2572f0174fa0b68"
+    },
+    {
+      "path": "cases/shogi.md",
+      "bytes": 6635,
+      "sha256": "5c653814e6fb3f223e8861d2539f3792e8b79d0327addf87589948c386a99839"
     },
     {
       "path": "cases/vln.md",

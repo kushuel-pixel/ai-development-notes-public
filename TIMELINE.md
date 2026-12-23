@@ -9,6 +9,7 @@ AIを使った研究・開発のうち、公開した事例を時系列でまと
 | 6月〜9月 | [Path of Building（PoB）](cases/pob.md)の調査に取り組む。 |
 | 6月下旬 | 別のツールの試作が中断したため、ジャンケンゲームに戻り、ライフ制・対戦履歴を使う「三手決闘」を試作。 |
 | 8月 | [VLN](cases/vln.md)を試作。本人にとって開発上の転機となる。 |
+| 9月 | [将棋AIの比較実験](cases/shogi.md)。探索速度と指し手の関係を調べ、候補の再試験を経て比較の基準を変更。 |
 | 10月 | [数学のLean 4形式化](cases/math.md)に取り組む。指定した入力族のn+8手上界をまとめ、10月23日付の再実行記録を整備。最短性は未証明。 |
 | 10月24日（日本時間・公開確認日） | 数学資料の[公開Git](https://github.com/kushuel-pixel/acc-nplus8-lean/tree/3ce25bf13b32d31e6989ab663a913b65779624e4)と、SAIR ACC Proof Trackへの部分成果の公開投稿を確認。公開IDは **ACC-P000019**。プラットフォームによる検証済みという意味ではない。 |
 | 12月 | [活動紹介](README.md)に[4×4ライツアウト](https://github.com/kushuel-pixel/lean-lights-out-4x4)と[ダンス帽 × 閉区間](https://github.com/kushuel-pixel/lean-dunce-hat-collapse)の検証例を追加。研究テーマと、再現手順のある公開資料を分けて整理。 |
