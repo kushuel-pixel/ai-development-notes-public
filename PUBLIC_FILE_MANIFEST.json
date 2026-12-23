@@ -3,8 +3,8 @@
   "date": "2026-12-23",
   "scope": "Public activity introduction only. Mathematical source and evidence are linked, not bundled.",
   "self_excluded": "PUBLIC_FILE_MANIFEST.json",
-  "payload_file_count": 12,
-  "total_file_count_including_this_manifest": 13,
+  "payload_file_count": 13,
+  "total_file_count_including_this_manifest": 14,
   "license_scope": "See PUBLICATION_POLICY.md. No blanket additional license is granted for this activity introduction.",
   "files": [
     {
@@ -29,18 +29,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 4121,
-      "sha256": "5eb677d303a774903b8a3b2a32a99039bd8fa1baef90e8d7729e9c60833d1d0f"
+      "bytes": 4291,
+      "sha256": "d034ce5e250a9d717425ae5dae4154316f6cd92b8c4df93fae736fc33d4c668b"
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 2708,
-      "sha256": "3369d42df995a9cbc7c4b3360555fe800a4c7b879fa6eecb96d32633d4967898"
+      "bytes": 3077,
+      "sha256": "af6f85ecaec7e18f8bf28ea198c6a163a6f02728d0899f2281d04c6ce75c760a"
     },
     {
       "path": "TIMELINE.md",
-      "bytes": 2044,
-      "sha256": "12758207e6556e89ef6747670bc361116ca6dad6352dc32eeea5e1538d5d6148"
+      "bytes": 3054,
+      "sha256": "c94c50b02300e7c58de259fb62e0d35ea13c053fd563fbf189a8224231e5c06c"
+    },
+    {
+      "path": "cases/acc.md",
+      "bytes": 11091,
+      "sha256": "e5575134523a057a611554dade9596bcad76612efd849e194f7ddffa32e7a483"
     },
     {
       "path": "cases/janken.md",
@@ -49,8 +54,8 @@
     },
     {
       "path": "cases/math.md",
-      "bytes": 3034,
-      "sha256": "c0d1253c4c356161f424666f2e24e776974d2ed39b3cae271680dd4b9a870ab4"
+      "bytes": 3447,
+      "sha256": "10d787632e01770a053306be4f5a405727b56a60e46ab982a5fab5774320deff"
     },
     {
       "path": "cases/pob.md",
@@ -59,8 +64,8 @@
     },
     {
       "path": "cases/shogi.md",
-      "bytes": 6635,
-      "sha256": "5c653814e6fb3f223e8861d2539f3792e8b79d0327addf87589948c386a99839"
+      "bytes": 6709,
+      "sha256": "d3ea4528a9d6743e449c301a75a0eb24816c8984ec486ed9ba34d6a5c4220e22"
     },
     {
       "path": "cases/vln.md",
